@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install BurstCapture</title>
+<style>body{font:18px -apple-system,sans-serif;max-width:32em;margin:2em auto;padding:0 1em}
+a.btn{display:block;text-align:center;background:#007aff;color:#fff;padding:.9em;border-radius:12px;text-decoration:none;font-weight:600}</style>
+</head><body>
+<h1>BurstCapture 0.2</h1>
+<p><a class="btn" id="install" href="#">Install BurstCapture</a></p>
+<ol>
+<li>Open this page in <b>Safari</b> (not inside Slack).</li>
+<li>Tap <b>Install</b>, then <b>Install</b> again in the pop-up.</li>
+<li>Go to <b>Settings → General → VPN &amp; Device Management → SRI International → Trust</b>. Restart if asked.</li>
+<li>Open BurstCapture.</li>
+</ol>
+<script>
+  var manifest = new URL('manifest.plist', location.href).href;
+  document.getElementById('install').href =
+    'itms-services://?action=download-manifest&url=' + encodeURIComponent(manifest);
+</script>
+</body></html>
