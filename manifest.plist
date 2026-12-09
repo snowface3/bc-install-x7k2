@@ -15,7 +15,7 @@
       <key>metadata</key>
       <dict>
         <key>bundle-identifier</key><string>com.e31650.burstcapture</string>
-        <key>bundle-version</key><string>0.2</string>
+        <key>bundle-version</key><string>0.4</string>
         <key>kind</key><string>software</string>
         <key>title</key><string>BurstCapture</string>
       </dict>
